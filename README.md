@@ -1,8 +1,8 @@
 # Aureole Cursor
 
-Highlight your mouse cursor with rings or a glow, plus an optional mouse trail. Sharp at every size, all settings on one page.
+Rings or a pointer glow around your mouse cursor, plus an optional mouse trail. All settings are on one page.
 
-For World of Warcraft: Midnight (12.1.5). English and German. The timers use Blizzard's duration objects, so the rings keep working when combat values are restricted.
+For World of Warcraft: Midnight (12.1.5). English and German. The GCD and cast rings read their timing from Blizzard's duration objects, so they keep working when combat values are restricted.
 
 **Author:** Nightwalker559 · **License:** MIT with AI restriction
 
@@ -10,19 +10,19 @@ For World of Warcraft: Midnight (12.1.5). English and German. The timers use Bli
 
 ## Features
 
-- **Rings:** a fixed **Main Ring**, a **GCD Ring** that drains while the global cooldown runs, and a **Cast Ring** that fills for casts, drains for channels and handles empowered spells. GCD and Cast Ring can fade between two colors. Use every ring, only Main + Cast or only Main + GCD; unused options are hidden.
-- **Line style:** solid, dashed, dotted, ticks or segments, with eight thickness steps and an optional faint background track.
-- **Pointer glow:** instead of the rings, a soft halo and/or crisp border in the shape of the game's pointer, in one or two colors. A copy of the pointer is drawn while the game hides it (mouse-looking). Only the glow follows the opacity settings.
-- **Center mark:** dot, crosshair, double ring, corner brackets, sparkle, diamond, arrowhead, hexagon and more. Optional click pulse and **click wave** on left, right or both mouse buttons.
-- **Combat color:** the Main Ring, dot or glow switches color in combat and back afterwards.
-- **Mouse trail:** dots, leaves, snowflakes, stars, hearts, flames, paw prints, lightning, runes, confetti, energy and many more shapes. Color modes (rainbow, seasons, fire, water, arcane, custom gradients) and per-shape defaults for duration, spacing and size. Fast mouse movement stays gap-free.
-- **Color themes:** one dropdown colors everything at once (class, faction, fire, ice, nature, arcane, shadow, void, holy, fel, blood, aurora, sunset, silver, lagoon). Halloween, Anniversary, Christmas and New Year's Eve also change the trail (falling pumpkins, rising balloons, baubles, rockets). A button takes a theme over as your own colors.
+- **Rings:** the **Main Ring**, a **GCD Ring** that drains while the global cooldown runs, and a **Cast Ring** that fills during casts, drains during channels and handles empowered spells. GCD and Cast Ring can fade between two colors. You can use all three, only Main + Cast or only Main + GCD. Options of unused rings are hidden.
+- **Line style:** solid, dashed, dotted, ticks or segments, in eight thicknesses, with an optional faint background track.
+- **Pointer glow:** replaces the rings with a halo, a border or both, shaped like the game's pointer and drawn in one or two colors. While the game hides the pointer (mouse-looking), the glow draws a copy of it. Only the glow follows the opacity settings.
+- **Center mark:** dot, crosshair, double ring, corner brackets, sparkle, diamond, arrowhead, hexagon and a few others. A click pulse and a **click wave** can be switched on for the left, the right or both mouse buttons.
+- **Combat color:** the Main Ring, dot or glow changes color in combat and returns to normal afterwards.
+- **Mouse trail:** dots, leaves, snowflakes, stars, hearts, flames, paw prints, lightning, runes, confetti, energy and other shapes. Color modes include rainbow, seasons, fire, water, arcane and custom gradients. Every shape has its own default duration, spacing and size. Fast mouse movement leaves no gaps.
+- **Color themes:** one dropdown sets all colors at once: class, faction, fire, ice, nature, arcane, shadow, void, holy, fel, blood, aurora, sunset, silver and lagoon. Halloween, Anniversary, Christmas and New Year's Eve also change the trail (falling pumpkins, rising balloons, baubles, rockets). A button copies a theme into your own colors.
 - **Visibility:** overall opacity, a separate opacity out of combat, show in combat only, hide while mouse-looking, frame layer.
-- **Sharp at any size:** PNG textures in several resolutions, about half a MB in total.
+- **Textures:** PNG in several resolutions with sharp edges, about half a MB in total.
 
 ## Usage
 
-Open the settings with `/ac` or `/aureole` (`/aureolecursor` works too). Options that depend on another one are greyed out while they do not apply.
+Open the settings with `/ac`, `/aureole` or `/aureolecursor`. Options that depend on another one are greyed out while they do not apply.
 
 | Command | What it does |
 | --- | --- |
@@ -38,7 +38,7 @@ Open the settings with `/ac` or `/aureole` (`/aureolecursor` works too). Options
 ## Good to know
 
 - There are no health or power rings. Since Midnight those values are restricted for addons.
-- The trail uses a fixed pool of textures with engine-driven animations, so it costs almost nothing per frame.
+- The trail reuses a fixed pool of textures and lets the game engine run the animations.
 
 ---
 
