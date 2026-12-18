@@ -2,6 +2,11 @@
 
 ---
 
+## 1.2.3
+
+### Changed
+- TOC: added Interface 12.2 (120200).
+
 ## 1.2.2
 
 ### New
